@@ -62,11 +62,12 @@ This is the only valid order, all files for each granule group must be present.
 
 # Rules for including files during database query
 ### MOPITT
-
+If the MOPITT granule overlaps with the orbit at all, include it. MOPITT is subsetted by the basic fusion program.
 ### CERES
-
+If the CERES granule overlaps with the orbit at all, include it. CERES is subsetted by the basic fusion program.
 ### MODIS
-
+If the MODIS granule's start time resides within the orbit time, include it.
 ### ASTER
-
+If the ASTER granule's start time resides within the orbit time, include it.
 ### MISR
+If the MISR granule's start time resides within the orbit time, include it.
