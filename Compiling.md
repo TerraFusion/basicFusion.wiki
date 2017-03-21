@@ -1,4 +1,6 @@
-# Compilation
+[TOC]
+
+## Compilation
 
 This program has essentially two options for compiling. The program can be compiled with either static libraries or with purely dynamic libraries. Remembering the difference between static and dynamic:
 
