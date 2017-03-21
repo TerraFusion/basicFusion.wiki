@@ -2,20 +2,20 @@ This page outlines the list of rules that need to be followed by the input file 
 
 __FORCETOC__
 
-# Files that must be included
-### MOPITT 
+== Files that must be included ==
+===MOPITT=== 
 * MOP01-...
-### CERES
+===CERES===
 * CER_BDS_Terra-FM1_Edition3_...
 * CER_BDS_Terra-FM2_Edition3_...
-### MODIS
+===MODIS===
 * MOD021KM...
 * MOD03...
 * MOD02HKM...
 * MOD02QKM...
-### ASTER
+===ASTER===
 * AST_L1T_...
-### MISR
+===MISR===
 * MISR_AM1_GRP_ELLIPSOID[...]\_AA_...
 * MISR_AM1_GRP_ELLIPSOID[...]\_AF_...
 * MISR_AM1_GRP_ELLIPSOID[...]\_AN_...
@@ -29,14 +29,14 @@ __FORCETOC__
 * MISR_AM1_GP_GMP...
 * MISR_HRLL...
 
-# Specification for the ordering of the inputFiles.txt file
+==Specification for the ordering of the inputFiles.txt file==
 * All MOPITT files first, then all CERES, MODIS, ASTER then MISR.
 * All MOPITT should be listed from top to bottom by increasing time (top is earliest, bottom is most recent)
 * CERES granules come in pairs, an FM1 and FM2 file. An arbitrary number of pairs can be listed, but FM1 always comes before FM2. Each pair of files should also have identical dates as listed in the filename (non-blocking until database is fully populated). Pairs are listed in time-ascending manner like MOPITT.
 * MODIS files listed in time-ascending manner. Files must be listed as a "group" where each group can either be:
 [...]/MODIS/MOD021KM.A2007184.1610.006.2014231113627.hdf
 [...]/MODIS/MOD03.A2007184.1610.006.2012239144154.hdf
-**OR**
+'''OR'''
 [...]/MODIS/MOD021KM.A2007184.1625.006.2014231113702.hdf
 [...]/MODIS/MOD02HKM.A2007184.1625.006.2014230150204.hdf
 [...]/MODIS/MOD02QKM.A2007184.1625.006.2014230073105.hdf
@@ -62,14 +62,14 @@ Each file group should have the same dates as listed in the filename, but this r
 
 This is the only valid order, all files for each granule group must be present.
 
-# Rules for including files during database query
-### MOPITT
+==Rules for including files during database query==
+===MOPITT===
 If the MOPITT granule overlaps with the orbit at all, include it. MOPITT is subsetted by the basic fusion program.
-### CERES
+===CERES===
 If the CERES granule overlaps with the orbit at all, include it. CERES is subsetted by the basic fusion program.
-### MODIS
+===MODIS===
 If the MODIS granule's start time resides within the orbit time, include it.
-### ASTER
+===ASTER===
 If the ASTER granule's start time resides within the orbit time, include it.
-### MISR
+===MISR===
 If the MISR granule's start time resides within the orbit time, include it.
