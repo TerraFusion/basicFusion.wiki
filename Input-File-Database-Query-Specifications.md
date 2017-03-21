@@ -1,6 +1,6 @@
 This page outlines the list of rules that need to be followed by the input file database when querying the input HDF files for the Basic Fusion program.
 
-## Files that must be included
+# Files that must be included
 ### MOPITT 
 1. MOP01-...
 
@@ -31,7 +31,7 @@ This page outlines the list of rules that need to be followed by the input file 
 1. MISR_AM1_GP_GMP...
 1. MISR_HRLL...
 
-## Specification for the ordering of the inputFiles.txt file
+# Specification for the ordering of the inputFiles.txt file
 1. All MOPITT files first, then all CERES, MODIS, ASTER then MISR.
 1. All MOPITT should be listed from top to bottom by increasing time (top is earliest, bottom is most recent)
 1. CERES granules come in pairs, an FM1 and FM2 file. An arbitrary number of pairs can be listed, but FM1 always comes before FM2. Each pair of files should also have identical dates as listed in the filename (non-blocking until database is fully populated). Pairs are listed in time-ascending manner like MOPITT.
@@ -69,3 +69,14 @@ Each file group should have the same dates as listed in the filename, but this r
 [...]/MISR/MISR_HRLL_P022.hdf
 
 This is the only valid order, all files for each granule group must be present.
+
+# Rules for including files during database query
+### MOPITT
+
+### CERES
+
+### MODIS
+
+### ASTER
+
+### MISR
