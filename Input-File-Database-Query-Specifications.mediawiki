@@ -1,5 +1,7 @@
 This page outlines the list of rules that need to be followed by the input file database when querying the input HDF files for the Basic Fusion program.
 
+__FORCETOC__
+
 # Files that must be included
 ### MOPITT 
 * MOP01-...
