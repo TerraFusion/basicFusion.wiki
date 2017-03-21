@@ -37,15 +37,15 @@ This page outlines the list of rules that need to be followed by the input file 
 1. CERES granules come in pairs, an FM1 and FM2 file. An arbitrary number of pairs can be listed, but FM1 always comes before FM2. Each pair of files should also have identical dates as listed in the filename (non-blocking until database is fully populated). Pairs are listed in time-ascending manner like MOPITT.
 1. MODIS files listed in time-ascending manner. Files must be listed as a "group" where each group can either be:
 
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD021KM.A2007184.1610.006.2014231113627.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD03.A2007184.1610.006.2012239144154.hdf
+[...]/MODIS/MOD021KM.A2007184.1610.006.2014231113627.hdf
+[...]/MODIS/MOD03.A2007184.1610.006.2012239144154.hdf
 
 OR
 
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD021KM.A2007184.1625.006.2014231113702.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD02HKM.A2007184.1625.006.2014230150204.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD02QKM.A2007184.1625.006.2014230073105.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MODIS/MOD03.A2007184.1625.006.2012239144215.hdf
+[...]/MODIS/MOD021KM.A2007184.1625.006.2014231113702.hdf
+[...]/MODIS/MOD02HKM.A2007184.1625.006.2014230150204.hdf
+[...]/MODIS/MOD02QKM.A2007184.1625.006.2014230073105.hdf
+[...]/MODIS/MOD03.A2007184.1625.006.2012239144215.hdf
 
 So note that the next file after 1KM file can be either MOD03 file or MOD02HKM, nothing else.
 If the next file is MOD02HKM, what follows MUST be a QKM file followed by MOD03 file.
@@ -55,17 +55,17 @@ Each file group should have the same dates as listed in the filename, but this r
 
 1. ASTER is easy, just list in time-ascending manner.
 1. MISR must have files listed as such:
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AA_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AF_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AN_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_BA_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_BF_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_CA_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_CF_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_DA_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_DF_F03_0024.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_AGP_P022_F01_24.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_AM1_GP_GMP_P022_O040110_F03_0013.hdf
-/projects/sciteam/jq0/TerraFusion/oneorbit/MISR/MISR_HRLL_P022.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AA_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AF_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_AN_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_BA_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_BF_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_CA_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_CF_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_DA_F03_0024.hdf
+[...]/MISR/MISR_AM1_GRP_ELLIPSOID_GM_P022_O040110_DF_F03_0024.hdf
+[...]/MISR/MISR_AM1_AGP_P022_F01_24.hdf
+[...]/MISR/MISR_AM1_GP_GMP_P022_O040110_F03_0013.hdf
+[...]/MISR/MISR_HRLL_P022.hdf
 
 This is the only valid order, all files for each granule group must be present.
