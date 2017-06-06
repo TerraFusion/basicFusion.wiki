@@ -1,3 +1,8 @@
+# ROGER Parallel Execution
+High level flow chart:
+
+![High level flow chart](https://github.com/TerraFusion/basicFusion/blob/master/doc/FusionFlowChart.png)
+
 The Basic Fusion program itself is a purely serial program that takes advantage of no parallel libraries. One program instance is designed to generate a single granule of data, i.e. one Terra orbit. The large-scale datasets of this program are generated using an [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel) workflow. This document outlines one possible way of submitting parallel jobs on ROGER.
 
 ## Compiling
