@@ -3,4 +3,4 @@ The Basic Fusion program takes as an argument a text file containing all of the 
 
 1. Find all Terra files that exist in the file system. This should be done using a script. 
 
-# Queries
+## Queries
