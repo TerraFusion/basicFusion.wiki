@@ -45,3 +45,6 @@ Each line contains:
 1. Path to the orbit_info.bin file
 1. Error message redirection
 
+This commands file will then be passed to GNU parallel (as is documented on the linked ROGER page) inside the PBS script. Submit the PBS script to the job scheduler using `qsub [PBS script name]`. You can view the status of your job by using `qstat | grep [NCSA username]`. A status of Q means it is enqueued. R means it is running. C means it is complete. 
+
+Example PBS scripts that contain the necessary parameters can be found on the ROGER documentation.
