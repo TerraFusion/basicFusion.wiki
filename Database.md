@@ -12,3 +12,4 @@ Once the database has been created, SQlite queries can be performed to gather a 
 
 Because the Fusion program is particularly picky about how the input files list is ordered, significant care has to be taken to order the files after they have been queried from the database. A shell script has been created that does the work of querying the database and then also ordering the files. This is located under metadata-input/genInput/genFusionInput.sh. This script makes it easy to generate a properly formatted input file for the Fusion program.
 
+Please refer to the database README.md file located at:  basicFusion/metadata-input/README.md.
