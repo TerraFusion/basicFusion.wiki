@@ -8,7 +8,7 @@ The Basic Fusion program takes as an argument a text file containing all of the 
 The --discards, --anomalies, and --trace arguments to the Python script can be passed so that file parsing can be logged. The arguments will display discarded files, files that the script does not know how to handle (anomalies), and a verbose error log, respectively.
 
 ## Queries
-Once the database has been created, SQlite queries can be performed to gather information. A shell wrapper script has been provided under metadata-input/queries.bash. These SQlite queries can be called from the terminal or from another shell script.
+Once the database has been created, SQlite queries can be performed to gather a list of HDF files based on various parameters. A shell wrapper script has been provided for various SQlite queries under metadata-input/queries.bash. These queries can be called from the terminal or from another shell script.
 
 Because the Fusion program is particularly picky about how the input files list is ordered, significant care has to be taken to order the files after they have been queried from the database. A shell script has been created that does the work of querying the database and then also ordering the files. This is located under metadata-input/genInput/genFusionInput.sh. This script makes it easy to generate a properly formatted input file for the Fusion program.
 
