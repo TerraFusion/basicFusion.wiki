@@ -4,7 +4,9 @@
 
   It is required to test all metadata with UAT CMR. To supply TerraFusion metadata into CMR, you will need an [UAT account](http://uat.urs.earthdata.nasa.gov/). This account is different from NASA URS account and you need to sign up although you might have NARA URS account already.
 
-  Once you signed up, you need to contact support@earthdata.ndata.gov so that NASA CMR team can setup data provider id and associate it with your UAT account. For example, FUSION is given to us as data provider id. This id is required when you make CMR API calls. 
+  Once you signed up, you need to contact support@earthdata.ndata.gov so that NASA CMR team can setup data provider id and associate it with your UAT account. For example, **FUSION** is given to us as data provider id. This id is required when you make CMR API calls. The same id can be linked to many UAT users (e.g., hyoklee and richielo).
+
+  
  
 
  
