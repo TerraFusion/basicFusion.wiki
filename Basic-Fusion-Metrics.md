@@ -7,4 +7,4 @@
     - 1 Year uncompressed: ???
     - 1 year compressed (2013): 
 * Untarring time for 1 year: 
-* Ratio of input file size to output for one orbit:
+* Ratio of output file size to input for one orbit: For orbit 69400, input files total 13.3 GB. Output is 41.5 GB. Ratio: **41.5 / 13.3 = 3.12.** NOTE That this ratio is subject to change from orbit to orbit due to subsetting and/or possibly corrupt files.
