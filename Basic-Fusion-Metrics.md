@@ -6,3 +6,4 @@
     - 1 granule compressed: 20GB to 75GB
     - 1 Year uncompressed: ???
     - 1 year compressed (2013): 
+* Untarring time for 1 year: 
