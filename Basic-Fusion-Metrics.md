@@ -7,3 +7,4 @@
     - 1 Year uncompressed: ???
     - 1 year compressed (2013): 
 * Untarring time for 1 year: 
+* Ratio of input file size to output for one orbit:
