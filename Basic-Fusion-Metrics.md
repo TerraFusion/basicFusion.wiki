@@ -10,3 +10,12 @@
 * Tarring time for 1 year BF input: ~ 7 Days
 * Untarring time for 1 year BF input: ~ 7 Days
 * Ratio of output file size to input for one orbit: For orbit 69400, input files total 13.3 GB. Output is 41.5 GB. Ratio: **41.5 / 13.3 = 3.12.** NOTE That this ratio is subject to change from orbit to orbit due to subsetting and/or possibly corrupt files.
+
+* Python tarring of input files by orbit:
+    - DB query using python multithreading
+    - tar file generation using python multiprocessing
+    - Login node, 1 instance of program
+    - 2 tar files: 15GB + 13GB / 1m15s = 22.4 GB / min
+    - 6 tar files: 15GB+13GB+12GB+14GB+16GB+14GB / 2m27s = 33.6 GB / min
+    - 10 tar files: 135GB / 3m35s = 38.6GB/min
+    - 15 tar files: 204GB / 5m6s = 40GB/min
