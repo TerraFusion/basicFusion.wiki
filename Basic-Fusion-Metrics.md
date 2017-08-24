@@ -19,3 +19,4 @@
     - 6 tar files: 15GB+13GB+12GB+14GB+16GB+14GB / 2m27s = 33.6 GB / min
     - 10 tar files: 135GB / 3m35s = 38.6GB/min
     - 15 tar files: 204GB / 5m6s = 40GB/min
+    - 20 tar files: 417GB/11.4min = 36.5GB/min
