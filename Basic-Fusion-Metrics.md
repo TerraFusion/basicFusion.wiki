@@ -22,3 +22,6 @@ ___
     - 20 tar files: 417GB/11.4min = 36.5GB/min
     - 30 tar files **with MULTIPROCESSING for SQL queries**: 417GB/10min = 41.7GB/min
     - **AUG 25** I rewrote the script to use MPI. Using 5 nodes, 20 processors per node on ROGER, I managed 78.7GB/min (1.4TB / 17min50s). Can probably go higher with more nodes.
+___
+NEARLINE TRANSFER SPEED
+* Transferring 100 tar files from scratch -> nearline, about 15GB each: 5.86GB/s
