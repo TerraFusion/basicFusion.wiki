@@ -5,3 +5,4 @@
 * BF program MUST be run using HDF5 version 1.10.0, not any earlier version. Later versions may or may not be okay. Using an earlier HDF5 version will cause some HDF function calls to return unexpected values.
 * CERES geolocation values converted to latitude and longitude
 * If BF fails to open a file, it skips the entire granule (except for CERES. CERES will simply skip whatever camera failed to open).
+* You cannot assume that CERES FM1 and FM2 cameras will always be paired together. There may be instances where only one or the other are present.
