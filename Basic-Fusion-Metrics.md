@@ -29,11 +29,12 @@ NEARLINE TRANSFER SPEED
 
 ___
 ## Input File Sizes
-![mod](https://user-images.githubusercontent.com/11232769/31419054-365da7b0-adff-11e7-8562-b3edbc7af8cc.png)
-![mop](https://user-images.githubusercontent.com/11232769/31419055-367b6e4e-adff-11e7-8a07-7d5b2369d3eb.png)
-![ast](https://user-images.githubusercontent.com/11232769/31419056-369af886-adff-11e7-897c-77f55142b053.png)
-![cer](https://user-images.githubusercontent.com/11232769/31419057-36c3d3be-adff-11e7-9565-5f334a2c9b6e.png)
-![mis_agp](https://user-images.githubusercontent.com/11232769/31419059-36dbc168-adff-11e7-9675-e131c9d71df1.png)
-![mis_gmp](https://user-images.githubusercontent.com/11232769/31419060-36f462c2-adff-11e7-900a-b8d2357e5de9.png)
-![mis_grp](https://user-images.githubusercontent.com/11232769/31419061-370bf400-adff-11e7-9062-02eed7c6f376.png)
-![mis_hrll](https://user-images.githubusercontent.com/11232769/31419062-3726ba4c-adff-11e7-8e0f-40d4ffa731ed.png)
+[mod](https://user-images.githubusercontent.com/11232769/31419054-365da7b0-adff-11e7-8562-b3edbc7af8cc.png)
+NOTE that for MODIS, the histogram does not differentiate between the 1KM, QKM, HKM and MOD03 files.
+[mop](https://user-images.githubusercontent.com/11232769/31419055-367b6e4e-adff-11e7-8a07-7d5b2369d3eb.png)
+[ast](https://user-images.githubusercontent.com/11232769/31419056-369af886-adff-11e7-897c-77f55142b053.png)
+[cer](https://user-images.githubusercontent.com/11232769/31419057-36c3d3be-adff-11e7-9565-5f334a2c9b6e.png)
+[mis_agp](https://user-images.githubusercontent.com/11232769/31419059-36dbc168-adff-11e7-9675-e131c9d71df1.png)
+[mis_gmp](https://user-images.githubusercontent.com/11232769/31419060-36f462c2-adff-11e7-900a-b8d2357e5de9.png)
+[mis_grp](https://user-images.githubusercontent.com/11232769/31419061-370bf400-adff-11e7-9062-02eed7c6f376.png)
+[mis_hrll](https://user-images.githubusercontent.com/11232769/31419062-3726ba4c-adff-11e7-8e0f-40d4ffa731ed.png)
