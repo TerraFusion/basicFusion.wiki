@@ -24,4 +24,7 @@ The final product should be interoperable with netCDF. Thus, the following valid
 
 # Experiment
 
-To set up Python environment with matplotlib on Roger, run configureEnv.sh in the util directory. It will create a virtual environment in externLib/BFpyEnv with all the required dependencies. Source the externLib/BFpyEnv/bin/activate, then run the script.
+To set up Python environment with matplotlib on Roger, run 
+`configureEnv.sh` in the util directory. 
+
+It will create a virtual environment in `externLib/BFpyEnv` with all the required dependencies. Source the `source externLib/BFpyEnv/bin/activate`, then run the script.
