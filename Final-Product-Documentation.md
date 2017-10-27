@@ -6,3 +6,5 @@
 * CERES geolocation values converted to latitude and longitude
 * If BF fails to open a file, it skips the entire granule (except for CERES. CERES will simply skip whatever camera failed to open).
 * You cannot assume that CERES FM1 and FM2 cameras will always be paired together. There may be instances where only one or the other are present.
+
+* ORBITS 995 (start of mission) through 85302 (end of 2015) included in first initial processing
