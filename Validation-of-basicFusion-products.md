@@ -28,3 +28,11 @@ To set up Python environment with matplotlib on Roger, run
 `module load python/2.7.10` first and run `configureEnv.sh` in the util/ directory. 
 
 It will create a virtual environment in `externLib/BFpyEnv` with all the required dependencies. Source the `source externLib/BFpyEnv/bin/activate`, then run the `inquireSize.py` script.
+
+To install python-hdf4 to generate image from HDF4 files, install HDF4 first with -fPIC
+
+`export CFLAGS=-fPIC && ./configure --disable-netcdf --prefx=/home/username && make && make install`
+
+Then, export library and include
+
+`export INCLUDE_DIRS=/home/hyoklee/include &&  export LIBRARY_DIRS=/home/hyoklee/lib && pip install python-hdf4`
