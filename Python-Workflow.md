@@ -8,3 +8,4 @@ Run `python BFprocess.py -h` to see the arguments. This script performs the foll
 2. Run the Basic Fusion program on each orbit of the untarred input data.
 3. Push the Basic Fusion output data back to Nearline.
 
+PBS scripts use #PBS -l flags=commtransparent. Need to ask NCSA to add user to list that allows use of this flag. This flag spreads the nodes across the entire system. Needed because each MPI rank has high IO output and jobs were causing network congestion.
